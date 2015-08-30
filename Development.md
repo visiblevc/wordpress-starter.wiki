@@ -1,7 +1,9 @@
 Build a new version of the Wordpress image:
 
 ```
-docker build -t visiblevc/wordpress:0.1.0 .
+ID=$(docker build -t visiblevc/wordpress .)
+docker tag $ID visiblevc/wordpress:0.1.0
+docker tag $ID visiblevc/wordpress:latest
 ```
 
 Deploy it to Docker Hub:
