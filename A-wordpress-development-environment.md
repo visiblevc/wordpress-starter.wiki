@@ -1,5 +1,3 @@
-# A wordpress development environment
-
 So before we get started with that actual Wordpress workflow, we will first need a development environment. We will use Docker because it is really nice to be able to create whatever development environment you need on your machine without polluting it by installing everything locally. 
 
 That said, this article is not about Docker per say. There are hundreds of resources out there to learn Docker if you want to dive more into it. The rest of the article assumes you have [Docker](https://docs.docker.com/) and [Docker Compose](https://docs.docker.com/compose/install/) installed and we will:
