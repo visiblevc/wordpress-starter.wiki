@@ -1,7 +1,7 @@
 Build a new version of the Wordpress image:
 
 ```
-docker build -t visiblevc/wordpress .
+docker build --no-cache -t visiblevc/wordpress .
 docker tag visiblevc/wordpress visiblevc/wordpress:0.1.0
 ```
 
