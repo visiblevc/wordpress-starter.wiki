@@ -1,3 +1,7 @@
+## Development
+
+## Deploy
+
 Build a new version of the Wordpress image:
 
 ```
@@ -11,12 +15,4 @@ Deploy it to Docker Hub:
 
 ```
 docker push visiblevc/wordpress
-```
-
-Clear local image:
-
-```
-docker images
-docker rmi -f visiblevc/wordpress
-docker pull visiblevc/wordpress
 ```
