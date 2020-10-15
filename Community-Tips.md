@@ -65,7 +65,8 @@ Sometimes it is useful to have xdebug, not just for remote debugging but to have
 > You are using xdebug, which overloads the default var_dump() to give you prettier and more configurable output.
 https://stackoverflow.com/questions/34342777/how-to-see-full-content-of-long-strings-with-var-dump-in-php
 
-add those lines to your custom .dockerfile and (optionally) expose port 9000 in your dockerfile
+add those lines to your custom .dockerfile and (optionally) expose port 9000 in your docker-compose.yml
+
 ````bash
 USER root
 
