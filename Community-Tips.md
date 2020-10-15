@@ -61,6 +61,8 @@ It may take multiple tries until you figure out the correct software packages fo
 
 #### Building an Image with XDEBUG
 
+> Contributor: [@b0rt](https://github.com/b0rt)
+
 Sometimes it is useful to have xdebug, not just for remote debugging but to have better var_dump output as described here pretty well
 > You are using xdebug, which overloads the default var_dump() to give you prettier and more configurable output.
 https://stackoverflow.com/questions/34342777/how-to-see-full-content-of-long-strings-with-var-dump-in-php
