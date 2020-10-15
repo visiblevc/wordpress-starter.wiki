@@ -1,6 +1,7 @@
 ### Contents
 
 - [Building an image with added PHP extensions](#building-an-image-with-added-php-extensions)
+- [Building an Image with XDEBUG](#building-an-image-with-xdebug)
 
 
 #### Building an Image with Added PHP Extensions
